@@ -1,0 +1,248 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\msodl\\source\\repos\\CyberAwarenessBotGUI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FC8BB319-3826-A764-CBAF-E13F5B1A4CC7}|CyberAwarenessBotGUI\\CyberAwarenessBotGUI.csproj|c:\\users\\msodl\\source\\repos\\cyberawarenessbotgui\\cyberawarenessbotgui\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FC8BB319-3826-A764-CBAF-E13F5B1A4CC7}|CyberAwarenessBotGUI\\CyberAwarenessBotGUI.csproj|solutionrelative:cyberawarenessbotgui\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC8BB319-3826-A764-CBAF-E13F5B1A4CC7}|CyberAwarenessBotGUI\\CyberAwarenessBotGUI.csproj|c:\\users\\msodl\\source\\repos\\cyberawarenessbotgui\\cyberawarenessbotgui\\messages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC8BB319-3826-A764-CBAF-E13F5B1A4CC7}|CyberAwarenessBotGUI\\CyberAwarenessBotGUI.csproj|solutionrelative:cyberawarenessbotgui\\messages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC8BB319-3826-A764-CBAF-E13F5B1A4CC7}|CyberAwarenessBotGUI\\CyberAwarenessBotGUI.csproj|c:\\users\\msodl\\source\\repos\\cyberawarenessbotgui\\cyberawarenessbotgui\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC8BB319-3826-A764-CBAF-E13F5B1A4CC7}|CyberAwarenessBotGUI\\CyberAwarenessBotGUI.csproj|solutionrelative:cyberawarenessbotgui\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC8BB319-3826-A764-CBAF-E13F5B1A4CC7}|CyberAwarenessBotGUI\\CyberAwarenessBotGUI.csproj|c:\\users\\msodl\\source\\repos\\cyberawarenessbotgui\\cyberawarenessbotgui\\botresponsehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC8BB319-3826-A764-CBAF-E13F5B1A4CC7}|CyberAwarenessBotGUI\\CyberAwarenessBotGUI.csproj|solutionrelative:cyberawarenessbotgui\\botresponsehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC8BB319-3826-A764-CBAF-E13F5B1A4CC7}|CyberAwarenessBotGUI\\CyberAwarenessBotGUI.csproj|c:\\users\\msodl\\source\\repos\\cyberawarenessbotgui\\cyberawarenessbotgui\\keywordmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC8BB319-3826-A764-CBAF-E13F5B1A4CC7}|CyberAwarenessBotGUI\\CyberAwarenessBotGUI.csproj|solutionrelative:cyberawarenessbotgui\\keywordmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC8BB319-3826-A764-CBAF-E13F5B1A4CC7}|CyberAwarenessBotGUI\\CyberAwarenessBotGUI.csproj|c:\\users\\msodl\\source\\repos\\cyberawarenessbotgui\\cyberawarenessbotgui\\topicmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC8BB319-3826-A764-CBAF-E13F5B1A4CC7}|CyberAwarenessBotGUI\\CyberAwarenessBotGUI.csproj|solutionrelative:cyberawarenessbotgui\\topicmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC8BB319-3826-A764-CBAF-E13F5B1A4CC7}|CyberAwarenessBotGUI\\CyberAwarenessBotGUI.csproj|c:\\users\\msodl\\source\\repos\\cyberawarenessbotgui\\cyberawarenessbotgui\\generatedresponses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC8BB319-3826-A764-CBAF-E13F5B1A4CC7}|CyberAwarenessBotGUI\\CyberAwarenessBotGUI.csproj|solutionrelative:cyberawarenessbotgui\\generatedresponses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC8BB319-3826-A764-CBAF-E13F5B1A4CC7}|CyberAwarenessBotGUI\\CyberAwarenessBotGUI.csproj|c:\\users\\msodl\\source\\repos\\cyberawarenessbotgui\\cyberawarenessbotgui\\sentimentmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC8BB319-3826-A764-CBAF-E13F5B1A4CC7}|CyberAwarenessBotGUI\\CyberAwarenessBotGUI.csproj|solutionrelative:cyberawarenessbotgui\\sentimentmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC8BB319-3826-A764-CBAF-E13F5B1A4CC7}|CyberAwarenessBotGUI\\CyberAwarenessBotGUI.csproj|c:\\users\\msodl\\source\\repos\\cyberawarenessbotgui\\cyberawarenessbotgui\\textutilities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC8BB319-3826-A764-CBAF-E13F5B1A4CC7}|CyberAwarenessBotGUI\\CyberAwarenessBotGUI.csproj|solutionrelative:cyberawarenessbotgui\\textutilities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC8BB319-3826-A764-CBAF-E13F5B1A4CC7}|CyberAwarenessBotGUI\\CyberAwarenessBotGUI.csproj|c:\\users\\msodl\\source\\repos\\cyberawarenessbotgui\\cyberawarenessbotgui\\soundmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC8BB319-3826-A764-CBAF-E13F5B1A4CC7}|CyberAwarenessBotGUI\\CyberAwarenessBotGUI.csproj|solutionrelative:cyberawarenessbotgui\\soundmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC8BB319-3826-A764-CBAF-E13F5B1A4CC7}|CyberAwarenessBotGUI\\CyberAwarenessBotGUI.csproj|c:\\users\\msodl\\source\\repos\\cyberawarenessbotgui\\cyberawarenessbotgui\\chatbot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC8BB319-3826-A764-CBAF-E13F5B1A4CC7}|CyberAwarenessBotGUI\\CyberAwarenessBotGUI.csproj|solutionrelative:cyberawarenessbotgui\\chatbot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC8BB319-3826-A764-CBAF-E13F5B1A4CC7}|CyberAwarenessBotGUI\\CyberAwarenessBotGUI.csproj|c:\\users\\msodl\\source\\repos\\cyberawarenessbotgui\\cyberawarenessbotgui\\chatmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC8BB319-3826-A764-CBAF-E13F5B1A4CC7}|CyberAwarenessBotGUI\\CyberAwarenessBotGUI.csproj|solutionrelative:cyberawarenessbotgui\\chatmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC8BB319-3826-A764-CBAF-E13F5B1A4CC7}|CyberAwarenessBotGUI\\CyberAwarenessBotGUI.csproj|c:\\users\\msodl\\source\\repos\\cyberawarenessbotgui\\cyberawarenessbotgui\\conversationmemory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC8BB319-3826-A764-CBAF-E13F5B1A4CC7}|CyberAwarenessBotGUI\\CyberAwarenessBotGUI.csproj|solutionrelative:cyberawarenessbotgui\\conversationmemory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC8BB319-3826-A764-CBAF-E13F5B1A4CC7}|CyberAwarenessBotGUI\\CyberAwarenessBotGUI.csproj|c:\\users\\msodl\\source\\repos\\cyberawarenessbotgui\\cyberawarenessbotgui\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC8BB319-3826-A764-CBAF-E13F5B1A4CC7}|CyberAwarenessBotGUI\\CyberAwarenessBotGUI.csproj|solutionrelative:cyberawarenessbotgui\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "KeywordManager.cs",
+              "DocumentMoniker": "C:\\Users\\msodl\\source\\repos\\CyberAwarenessBotGUI\\CyberAwarenessBotGUI\\KeywordManager.cs",
+              "RelativeDocumentMoniker": "CyberAwarenessBotGUI\\KeywordManager.cs",
+              "ToolTip": "C:\\Users\\msodl\\source\\repos\\CyberAwarenessBotGUI\\CyberAwarenessBotGUI\\KeywordManager.cs",
+              "RelativeToolTip": "CyberAwarenessBotGUI\\KeywordManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T16:05:46.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BotResponseHandler.cs",
+              "DocumentMoniker": "C:\\Users\\msodl\\source\\repos\\CyberAwarenessBotGUI\\CyberAwarenessBotGUI\\BotResponseHandler.cs",
+              "RelativeDocumentMoniker": "CyberAwarenessBotGUI\\BotResponseHandler.cs",
+              "ToolTip": "C:\\Users\\msodl\\source\\repos\\CyberAwarenessBotGUI\\CyberAwarenessBotGUI\\BotResponseHandler.cs",
+              "RelativeToolTip": "CyberAwarenessBotGUI\\BotResponseHandler.cs",
+              "ViewState": "AgIAAMYAAAAAAAAAAAAowOIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T12:39:33.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\msodl\\source\\repos\\CyberAwarenessBotGUI\\CyberAwarenessBotGUI\\User.cs",
+              "RelativeDocumentMoniker": "CyberAwarenessBotGUI\\User.cs",
+              "ToolTip": "C:\\Users\\msodl\\source\\repos\\CyberAwarenessBotGUI\\CyberAwarenessBotGUI\\User.cs",
+              "RelativeToolTip": "CyberAwarenessBotGUI\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T12:40:56.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Messages.cs",
+              "DocumentMoniker": "C:\\Users\\msodl\\source\\repos\\CyberAwarenessBotGUI\\CyberAwarenessBotGUI\\Messages.cs",
+              "RelativeDocumentMoniker": "CyberAwarenessBotGUI\\Messages.cs",
+              "ToolTip": "C:\\Users\\msodl\\source\\repos\\CyberAwarenessBotGUI\\CyberAwarenessBotGUI\\Messages.cs",
+              "RelativeToolTip": "CyberAwarenessBotGUI\\Messages.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T20:01:11.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\msodl\\source\\repos\\CyberAwarenessBotGUI\\CyberAwarenessBotGUI\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "CyberAwarenessBotGUI\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\msodl\\source\\repos\\CyberAwarenessBotGUI\\CyberAwarenessBotGUI\\MainWindow.xaml",
+              "RelativeToolTip": "CyberAwarenessBotGUI\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-11T14:28:44.242Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "topicManager.cs",
+              "DocumentMoniker": "C:\\Users\\msodl\\source\\repos\\CyberAwarenessBotGUI\\CyberAwarenessBotGUI\\topicManager.cs",
+              "RelativeDocumentMoniker": "CyberAwarenessBotGUI\\topicManager.cs",
+              "ToolTip": "C:\\Users\\msodl\\source\\repos\\CyberAwarenessBotGUI\\CyberAwarenessBotGUI\\topicManager.cs",
+              "RelativeToolTip": "CyberAwarenessBotGUI\\topicManager.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwCcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T15:56:52.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GeneratedResponses.cs",
+              "DocumentMoniker": "C:\\Users\\msodl\\source\\repos\\CyberAwarenessBotGUI\\CyberAwarenessBotGUI\\GeneratedResponses.cs",
+              "RelativeDocumentMoniker": "CyberAwarenessBotGUI\\GeneratedResponses.cs",
+              "ToolTip": "C:\\Users\\msodl\\source\\repos\\CyberAwarenessBotGUI\\CyberAwarenessBotGUI\\GeneratedResponses.cs",
+              "RelativeToolTip": "CyberAwarenessBotGUI\\GeneratedResponses.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAowCUAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T21:51:52.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SentimentManager.cs",
+              "DocumentMoniker": "C:\\Users\\msodl\\source\\repos\\CyberAwarenessBotGUI\\CyberAwarenessBotGUI\\SentimentManager.cs",
+              "RelativeDocumentMoniker": "CyberAwarenessBotGUI\\SentimentManager.cs",
+              "ToolTip": "C:\\Users\\msodl\\source\\repos\\CyberAwarenessBotGUI\\CyberAwarenessBotGUI\\SentimentManager.cs",
+              "RelativeToolTip": "CyberAwarenessBotGUI\\SentimentManager.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T15:52:17.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ChatBot.cs",
+              "DocumentMoniker": "C:\\Users\\msodl\\source\\repos\\CyberAwarenessBotGUI\\CyberAwarenessBotGUI\\ChatBot.cs",
+              "RelativeDocumentMoniker": "CyberAwarenessBotGUI\\ChatBot.cs",
+              "ToolTip": "C:\\Users\\msodl\\source\\repos\\CyberAwarenessBotGUI\\CyberAwarenessBotGUI\\ChatBot.cs",
+              "RelativeToolTip": "CyberAwarenessBotGUI\\ChatBot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAmwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T12:36:57.968Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SoundManager.cs",
+              "DocumentMoniker": "C:\\Users\\msodl\\source\\repos\\CyberAwarenessBotGUI\\CyberAwarenessBotGUI\\SoundManager.cs",
+              "RelativeDocumentMoniker": "CyberAwarenessBotGUI\\SoundManager.cs",
+              "ToolTip": "C:\\Users\\msodl\\source\\repos\\CyberAwarenessBotGUI\\CyberAwarenessBotGUI\\SoundManager.cs",
+              "RelativeToolTip": "CyberAwarenessBotGUI\\SoundManager.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAUwBIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T12:38:36.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TextUtilities.cs",
+              "DocumentMoniker": "C:\\Users\\msodl\\source\\repos\\CyberAwarenessBotGUI\\CyberAwarenessBotGUI\\TextUtilities.cs",
+              "RelativeDocumentMoniker": "CyberAwarenessBotGUI\\TextUtilities.cs",
+              "ToolTip": "C:\\Users\\msodl\\source\\repos\\CyberAwarenessBotGUI\\CyberAwarenessBotGUI\\TextUtilities.cs",
+              "RelativeToolTip": "CyberAwarenessBotGUI\\TextUtilities.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T12:40:17.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ConversationMemory.cs",
+              "DocumentMoniker": "C:\\Users\\msodl\\source\\repos\\CyberAwarenessBotGUI\\CyberAwarenessBotGUI\\ConversationMemory.cs",
+              "RelativeDocumentMoniker": "CyberAwarenessBotGUI\\ConversationMemory.cs",
+              "ToolTip": "C:\\Users\\msodl\\source\\repos\\CyberAwarenessBotGUI\\CyberAwarenessBotGUI\\ConversationMemory.cs",
+              "RelativeToolTip": "CyberAwarenessBotGUI\\ConversationMemory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T11:39:16.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "chatManager.cs",
+              "DocumentMoniker": "C:\\Users\\msodl\\source\\repos\\CyberAwarenessBotGUI\\CyberAwarenessBotGUI\\chatManager.cs",
+              "RelativeDocumentMoniker": "CyberAwarenessBotGUI\\chatManager.cs",
+              "ToolTip": "C:\\Users\\msodl\\source\\repos\\CyberAwarenessBotGUI\\CyberAwarenessBotGUI\\chatManager.cs",
+              "RelativeToolTip": "CyberAwarenessBotGUI\\chatManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T12:41:22.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\msodl\\source\\repos\\CyberAwarenessBotGUI\\CyberAwarenessBotGUI\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "CyberAwarenessBotGUI\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\msodl\\source\\repos\\CyberAwarenessBotGUI\\CyberAwarenessBotGUI\\MainWindow.xaml.cs",
+              "RelativeToolTip": "CyberAwarenessBotGUI\\MainWindow.xaml.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAADwv0cAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T14:28:43.933Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
